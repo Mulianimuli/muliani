@@ -1,0 +1,122 @@
+/* Reset Dasar */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif; /* Font yang premium/sinematik */
+    color: #f0f0f0;
+    background-color: #0d0d0d; /* Background gelap untuk kesan premium */
+    scroll-behavior: smooth;
+}
+
+/* Navigasi */
+.navbar {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    z-index: 1000;
+    background-color: rgba(13, 13, 13, 0.8); /* Transparan saat scroll */
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+nav a {
+    color: #f0f0f0;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #e6b800; /* Aksen warna emas/kuning */
+}
+
+/* 🖼️ Parallax Section */
+.parallax-section {
+    position: relative;
+    min-height: 100vh; /* Full-Screen Tampilan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Penting untuk Parallax */
+    padding: 100px 0; /* Memberi ruang di atas dan bawah */
+}
+
+.parallax-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Kunci Efek Parallax menggunakan CSS */
+    background-attachment: fixed; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; /* Resolusi Tinggi - Full Cover */
+    z-index: 1;
+}
+
+.parallax-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 800px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5); /* Latar belakang teks agar mudah dibaca */
+    border-radius: 10px;
+}
+
+.cinematic-title {
+    font-size: 3em;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.cinematic-narration {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+/* Konten Reguler dan CTA */
+.regular-content, .cta-section {
+    padding: 100px 5%;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Tombol CTA */
+.button {
+    display: inline-block;
+    padding: 12px 30px;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.primary {
+    background-color: #e6b800; /* CTA: Emas */
+    color: #0d0d0d;
+}
+
+.secondary {
+    background-color: transparent;
+    border: 2px solid #f0f0f0;
+    color: #f0f0f0;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
+
+.primary:hover {
+    background-color: #ffd700;
+}

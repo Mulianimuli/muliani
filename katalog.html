@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog & Karya Tersedia | [Nama Kreator]</title>
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="katalog-style.css"> </head>
+<body>
+
+    <header class="navbar">
+        <div class="logo"><a href="index.html">[Nama Kreator/Studio]</a></div>
+        <nav>
+            <a href="index.html#karya">Galeri Sinematik</a>
+            <a href="#katalog" class="cta-nav">Katalog</a>
+        </nav>
+    </header>
+
+    <main class="katalog-wrapper">
+        <h1 class="page-title">Katalog Karya & Setakan Premium</h1>
+        <p class="subtitle-text">Jelajahi karya yang tersedia untuk pembelian cetakan edisi terbatas atau lisensi.</p>
+
+        <section class="filter-controls">
+            <label for="filter-media">Filter Berdasarkan Media:</label>
+            <select id="filter-media">
+                <option value="all">Semua Kategori</option>
+                <option value="digital-art">Lukisan Digital</option>
+                <option value="photography">Fotografi Seni Rupa</option>
+                <option value="3d-installation">Instalasi 3D</option>
+                <option value="graphic-design">Desain Grafis</option>
+            </select>
+            </section>
+
+        <hr>
+
+        <section class="artwork-grid" id="artwork-list">
+            
+            <div class="artwork-card digital-art" data-category="digital-art">
+                <img src="img/download.jpg" alt="Artwork 1 Thumbnail">
+                <div class="card-info">
+                    <h3>Judul Karya I</h3>
+                    <p class="media-tag">Lukisan Digital</p>
+                    <p class="status">Tersedia: Cetakan Edisi Terbatas</p>
+                    <a href="detail-karya-1.html" class="button card-cta">Eksplorasi & Beli Cetakan</a>
+                </div>
+            </div>
+
+            <div class="artwork-card photography" data-category="photography">
+                <img src="img/download (1).jpg" alt="Artwork 2 Thumbnail">
+                <div class="card-info">
+                    <h3>Pesisir Sunyi</h3>
+                    <p class="media-tag">Fotografi Seni Rupa</p>
+                    <p class="status">Tersedia: Lisensi & Cetakan Terbuka</p>
+                    <a href="detail-karya-2.html" class="button card-cta">Detail & Lisensi</a>
+                </div>
+            </div>
+            
+            <div class="artwork-card 3d-installation" data-category="3d-installation">
+                <img src="img/Installation art (enstalasyon sanatı).jpg" alt="Artwork 3 Thumbnail">
+                <div class="card-info">
+                    <h3>Patung Metafisik (3D)</h3>
+                    <p class="media-tag">Instalasi 3D</p>
+                    <p class="status">Tersedia: File 3D & Konsultasi Instalasi</p>
+                    <a href="#" class="button card-cta">Hubungi untuk Proyek</a>
+                </div>
+            </div>
+
+            </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 [Nama Kreator]</p>
+    </footer>
+
+    <script src="katalog-script.js"></script>
+</body>
+</html>

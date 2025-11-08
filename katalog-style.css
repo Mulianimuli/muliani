@@ -1,0 +1,111 @@
+/* Styling Khusus Katalog */
+
+.katalog-wrapper {
+    padding-top: 100px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-left: 5%;
+    padding-right: 5%;
+    text-align: center;
+}
+
+.page-title {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+.subtitle-text {
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+/* Kontrol Filter */
+.filter-controls {
+    margin: 30px 0 50px 0;
+    text-align: left;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#filter-media {
+    padding: 10px;
+    background-color: #222;
+    color: #f0f0f0;
+    border: 1px solid #444;
+    border-radius: 4px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+/* 🖼️ Grid Karya */
+.artwork-grid {
+    display: grid;
+    /* Membuat layout responsif dengan maksimal 3 kolom */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 40px;
+    padding-bottom: 80px;
+}
+
+/* Styling Kartu Karya */
+.artwork-card {
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: left;
+    opacity: 1; /* Default visibility */
+    display: block;
+}
+
+.artwork-card.hidden {
+    opacity: 0;
+    height: 0;
+    margin: 0;
+    padding: 0;
+    transition: opacity 0.3s, height 0s 0.3s, margin 0s 0.3s, padding 0s 0.3s; /* Menyembunyikan dengan transisi */
+    display: none; /* Penting agar elemen tidak mengganggu layout setelah transisi */
+}
+
+.artwork-card img {
+    width: 100%;
+    height: 300px; /* Tinggi tetap untuk thumbnail */
+    object-fit: cover; /* Memastikan gambar mengisi area tanpa distorsi */
+    transition: transform 0.4s;
+}
+
+.artwork-card:hover img {
+    transform: scale(1.05);
+}
+
+.card-info {
+    padding: 20px;
+}
+
+.card-info h3 {
+    margin-top: 0;
+    font-size: 1.4em;
+}
+
+.media-tag {
+    color: #e6b800; /* Warna aksen */
+    font-size: 0.9em;
+    margin: 5px 0;
+}
+
+.status {
+    color: #ccc;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+.card-cta {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: #f0f0f0;
+    border-radius: 4px;
+    font-weight: normal;
+}
